@@ -8,10 +8,10 @@ body {
 
 header {
   text-align: center;
-  background: #333;
+  background: #0a5971;
   color: white;
   padding: 1rem;
-  border-radius: 8px;
+  border-radius: 10px;
 
 }
 
@@ -20,11 +20,11 @@ section {
    margin: 20px 0;
    padding: 15px;
    border-radius: 8px;
-   box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+   box-shadow: 0 2px 5px rgba(35, 20, 11, 0.826);
 }
 
 button {
-  background: #28a745;
+  background: #05526e;
     color: white;
     border: none;
     padding: 10px 20px;
@@ -33,5 +33,6 @@ button {
 }
 
 button:hover {
-    background: #218838;
+    background: #0987aa;
 }
+
